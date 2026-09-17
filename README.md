@@ -52,18 +52,13 @@ Hi! I'm a developer passionate about algorithmic trading, Web3/Solana, web scrap
 | [**web_scraper**](https://github.com/Brentuzi/web_scraper) | Universal web scraper: BS4 + Selenium, proxies, caching |
 | [**ExpenseTracker**](https://github.com/Brentuzi/ExpenseTracker) | WPF personal finance tracker with Excel export |
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Brentuzi&layout=compact&theme=tokyonight&hide=html,css)](https://github.com/anuraghazra/github-readme-stats)
-
-</div>
-
 ---
 
+## 📫 Contact
+
 <div align="center">
 
-*Contact me: [GitHub Issues](https://github.com/Brentuzi) · [Email](mailto:alex-vp@outlook.com)*
+[![GitHub](https://img.shields.io/badge/GitHub-Brentuzi-181717?style=for-the-badge&logo=github)](https://github.com/Brentuzi)
+[![Email](https://img.shields.io/badge/Email-alex--vp%40outlook.com-0078D4?style=for-the-badge&logo=microsoft-outlook)](mailto:alex-vp@outlook.com)
 
 </div>
