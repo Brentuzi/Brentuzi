@@ -12,7 +12,7 @@
 
 ## 👨‍💻 About
 
-Привет! Я разработчик, увлекаюсь алгоритмической торговлей, Web3/Solana, веб-скрейпингом и автоматизацией. Здесь собраны мои основные проекты — от ML-бота для торговли до веб-приложений и десктоп-утилит.
+Hi! I'm a developer passionate about algorithmic trading, Web3/Solana, web scraping, and automation. This profile showcases my main projects — from an ML trading bot to web apps and desktop utilities.
 
 ## 🛠 Tech Stack
 
@@ -38,19 +38,19 @@
 
 | Project | Description |
 |---|---|
-| [**algo_bot**](https://github.com/Brentuzi/algo_bot) | ML-трейдинг: XGBoost-модели входа, бэктесты, demo-бот OKX futures |
-| [**copytrading**](https://github.com/Brentuzi/copytrading) | Платформа копитрейдинга: NestJS + Next.js, синхронизация Bybit/OKX, Telegram |
-| [**polymarket**](https://github.com/Brentuzi/polymarket) | Арбитражный бот Polymarket, копитрейдинг-движки, бэктестеры стратегий |
-| [**portfolio**](https://github.com/Brentuzi/portfolio) | Trade Intelligence: анализ истории торгов, PnL, графики (Next.js + Supabase) |
+| [**algo_bot**](https://github.com/Brentuzi/algo_bot) | ML trading: XGBoost entry models, backtests, OKX futures demo bot |
+| [**copytrading**](https://github.com/Brentuzi/copytrading) | Copy-trading platform: NestJS + Next.js, Bybit/OKX sync, Telegram |
+| [**polymarket**](https://github.com/Brentuzi/polymarket) | Polymarket arbitrage bot, copy-trading engines, strategy backtesters |
+| [**portfolio**](https://github.com/Brentuzi/portfolio) | Trade Intelligence: trading history analysis, PnL, charts (Next.js + Supabase) |
 
 ### Tools & Apps
 
 | Project | Description |
 |---|---|
-| [**proxy-switcher**](https://github.com/Brentuzi/proxy-switcher) | WPF-приложение: локальный прокси с upstream-авторизацией, DPAPI-шифрование |
-| [**sih_buy**](https://github.com/Brentuzi/sih_buy) | Авто-покупка скинов CS2 через SIH Market API с Telegram-уведомлениями |
-| [**web_scraper**](https://github.com/Brentuzi/web_scraper) | Универсальный веб-скрейпер: BS4 + Selenium, прокси, кэширование |
-| [**ExpenseTracker**](https://github.com/Brentuzi/ExpenseTracker) | WPF-приложение учёта личных финансов с экспортом в Excel |
+| [**proxy-switcher**](https://github.com/Brentuzi/proxy-switcher) | WPF app: local proxy with upstream authentication, DPAPI-encrypted settings |
+| [**sih_buy**](https://github.com/Brentuzi/sih_buy) | Auto-buy CS2 skins via SIH Market API with Telegram notifications |
+| [**web_scraper**](https://github.com/Brentuzi/web_scraper) | Universal web scraper: BS4 + Selenium, proxies, caching |
+| [**ExpenseTracker**](https://github.com/Brentuzi/ExpenseTracker) | WPF personal finance tracker with Excel export |
 
 ## 📊 GitHub Stats
 
@@ -64,6 +64,6 @@
 
 <div align="center">
 
-*Связаться со мной: [GitHub Issues](https://github.com/Brentuzi) · [Email](mailto:alex-vp@outlook.com)*
+*Contact me: [GitHub Issues](https://github.com/Brentuzi) · [Email](mailto:alex-vp@outlook.com)*
 
 </div>
